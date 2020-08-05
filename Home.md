@@ -1,1 +1,1 @@
-<font style="vertical-align: inherit;">  linux ln命令使用参数</font>
+<a itemtype="url" href="http://www.aiqaq.com/grjy/86.html">  linux ln 命令使用参数详解(ln -s 软链接)（Linux映射文件夹） </a>
